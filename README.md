@@ -23,7 +23,7 @@ HTML | CSS | JavaScript | Python | Git | GitHub
 
 ### My Projects
 
-- AI Smart Job Portal
+- AI Smart interview preparation portal 
 - CineVerse Movie API
 - AI Smart Waste Segregation System
 
